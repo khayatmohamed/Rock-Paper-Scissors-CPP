@@ -243,6 +243,16 @@ The main objective of this project is to improve practical C++ programming skill
 - [ ] Replace `rand()` with modern C++ random generators.
 - [ ] Implement an object-oriented version.
 - [ ] Develop a graphical user interface.
+      
+## 📁 Project Structure
+
+```text
+Rock-Paper-Scissors-CPP/
+├── main.cpp
+├── README.md
+└── LICENSE
+```
+
 
 ## 🤝 Contributing
 
